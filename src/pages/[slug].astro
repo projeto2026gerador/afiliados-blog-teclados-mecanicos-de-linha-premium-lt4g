@@ -1,0 +1,350 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ProductReviewCard from '../components/ProductReviewCard.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  const validPosts = posts.filter(post => post.data.title && post.data.title.trim() !== "");
+  return validPosts.map(post => ({
+    params: { slug: post.slug },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await post.render();
+
+const hasProducts = post.data.reviewedProducts && post.data.reviewedProducts.length > 0;
+---
+
+<Layout title={`${post.data.title} | Melhores Sofás`} description={post.data.description}>
+  <article class="blog-post">
+    <!-- Categoria -->
+    {post.data.category && (
+      <span class="post-cat-badge">{post.data.category}</span>
+    )}
+    
+    <!-- Título Principal -->
+    <h1 class="post-main-title">{post.data.title}</h1>
+    
+    <!-- Meta Dados -->
+    <div class="post-meta-row">
+      <span class="meta-item author-name">Por {post.data.author || 'Equipe Melhores Sofás'}</span>
+      <span class="meta-divider">&bull;</span>
+      <span class="meta-item publish-date">
+        Publicado em {new Date(post.data.pubDate).toLocaleDateString('pt-BR', {
+          day: '2-digit',
+          month: 'long',
+          year: 'numeric'
+        })}
+      </span>
+    </div>
+
+    <!-- Imagem de Destaque -->
+    {post.data.heroImage && (
+      <div class="post-hero-image">
+        <img src={post.data.heroImage} alt={post.data.title} width="800" height="450" fetchpriority="high" decoding="async" />
+      </div>
+    )}
+
+    <!-- Sumário / Tabela de Conteúdos (Se houver produtos) -->
+    {hasProducts && (
+      <div class="table-of-contents">
+        <h3 class="toc-title">O que você verá neste artigo:</h3>
+        <ol class="toc-list">
+          <li>
+            <a href="#produtos-analisados">Modelos de Sofás Analisados:</a>
+            <ul class="toc-sublist">
+              {post.data.reviewedProducts.map(prod => (
+                <li>
+                  <a href={`#${prod.id || prod.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>
+                    {prod.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </li>
+          <li><a href="#guia-de-compra">Guia de Compra: Como escolher o Sofá Ideal</a></li>
+          <li><a href="#conclusao">Conclusão e Recomendações Finais</a></li>
+        </ol>
+      </div>
+    )}
+
+    <!-- Introdução / Corpo Superior do Markdown -->
+    <div class="blog-post-content animate-html">
+      <Content />
+    </div>
+
+    <!-- Seção de Produtos Analisados (se houver) -->
+    {hasProducts && (
+      <div class="products-analysis-section" id="produtos-analisados">
+        <h2 class="section-title">Análise Detalhada dos Melhores Modelos</h2>
+        
+        {post.data.reviewedProducts.map((prod, index) => (
+          <div class="product-review-wrapper">
+            <span class="product-rank-badge">#{index + 1}</span>
+            <ProductReviewCard
+              id={prod.id || prod.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}
+              title={prod.title}
+              image={prod.image}
+              rating={prod.rating}
+              reviewsCount={prod.reviewsCount}
+              amazonLink={prod.amazonLink}
+              priceEstimate={prod.priceEstimate}
+              specs={prod.specs}
+              pros={prod.pros}
+              cons={prod.cons}
+              description={prod.description}
+            />
+          </div>
+        ))}
+      </div>
+    )}
+    
+    <!-- Rodapé do Artigo se tiver produtos -->
+    {hasProducts && (
+      <div class="post-conclusion-section" id="conclusao">
+        <h2 class="section-title">Nossa Conclusão: Qual Sofá Comprar?</h2>
+        <p>O melhor sofá depende muito da sua necessidade e orçamento:</p>
+        <ul>
+          <li>Para a maior <strong>durabilidade e conforto</strong>, os modelos com molas ensacadas no assento são os mais indicados.</li>
+          <li>Para <strong>salas de TV</strong> onde se busca o máximo conforto para deitar, um sofá retrátil e reclinável é a escolha perfeita.</li>
+          <li>Se você tem <strong>espaço limitado</strong>, os modelos compactos de 2 ou 3 lugares oferecem excelente aproveitamento sem comprometer a circulação.</li>
+        </ul>
+        <p>Esperamos que este guia tenha facilitado sua escolha! Lembre-se de clicar em nossos links afiliados para conferir o melhor preço atual e as avaliações de outros usuários.</p>
+      </div>
+    )}
+  </article>
+</Layout>
+
+<style>
+  .blog-post {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    box-shadow: var(--shadow-subtle);
+  }
+
+  @media (min-width: 768px) {
+    .blog-post {
+      padding: 3rem;
+    }
+  }
+
+  .post-cat-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    background-color: #ffedd5;
+    color: var(--primary-color);
+    padding: 0.35rem 0.75rem;
+    border-radius: 0.25rem;
+    margin-bottom: 1.25rem;
+    letter-spacing: 0.05em;
+  }
+
+  .post-main-title {
+    font-size: 2rem;
+    line-height: 1.25;
+    margin-bottom: 1rem;
+    color: #0f172a;
+  }
+
+  @media (min-width: 768px) {
+    .post-main-title {
+      font-size: 2.5rem;
+    }
+  }
+
+  .post-meta-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+  }
+
+  .post-hero-image {
+    width: 100%;
+    max-height: 450px;
+    overflow: hidden;
+    border-radius: 0.75rem;
+    margin-bottom: 2.5rem;
+    border: 1px solid var(--border-color);
+  }
+
+  .post-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Tabela de Conteúdos */
+  .table-of-contents {
+    background-color: #f8fafc;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 0 0.5rem 0.5rem 0;
+    padding: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .toc-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0.75rem;
+  }
+
+  .toc-list {
+    padding-left: 1.25rem;
+  }
+
+  .toc-list li {
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+    color: #334155;
+  }
+
+  .toc-list a {
+    color: #334155;
+    font-weight: 500;
+  }
+
+  .toc-list a:hover {
+    color: var(--primary-color);
+  }
+
+  .toc-sublist {
+    list-style: none;
+    padding-left: 1rem;
+    margin-top: 0.25rem;
+  }
+
+  .toc-sublist li {
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .toc-sublist a {
+    font-weight: 400;
+    color: var(--text-muted);
+  }
+
+  .toc-sublist a:hover {
+    color: var(--primary-color);
+  }
+
+  /* Seções de Produtos */
+  .products-analysis-section {
+    margin-top: 3.5rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+    color: #0f172a;
+    margin-bottom: 2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--border-color);
+  }
+
+  .product-review-wrapper {
+    position: relative;
+    margin-bottom: 3.5rem;
+  }
+
+  .product-rank-badge {
+    position: absolute;
+    top: -12px;
+    left: 20px;
+    background-color: #0f172a;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.9rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.25rem;
+    z-index: 10;
+    box-shadow: var(--shadow-subtle);
+  }
+
+  .post-conclusion-section {
+    margin-top: 3.5rem;
+    background-color: #fffbef;
+    border: 1px solid #fef3c7;
+    border-radius: 0.75rem;
+    padding: 2rem;
+  }
+
+  .post-conclusion-section h2 {
+    border-bottom-color: #fde68a;
+  }
+
+  .post-conclusion-section ul {
+    margin-bottom: 1.5rem;
+    padding-left: 1.5rem;
+  }
+
+  .post-conclusion-section li {
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+    color: #334155;
+  }
+
+  .post-conclusion-section p {
+    font-size: 1.05rem;
+    color: #334155;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+
+  /* Estilos para renderização de HTML importado do WordPress */
+  .animate-html img {
+    margin: 1.5rem auto;
+    box-shadow: var(--shadow-subtle);
+  }
+
+  .animate-html img.alignleft {
+    float: left;
+    margin-right: 1.5rem;
+    margin-top: 0.5rem;
+    max-width: 250px;
+  }
+
+  .animate-html img.alignright {
+    float: right;
+    margin-left: 1.5rem;
+    margin-top: 0.5rem;
+    max-width: 250px;
+  }
+
+  .animate-html img.aligncenter {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .animate-html::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+
+  .animate-html h2 {
+    font-size: 1.6rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: #0f172a;
+    clear: both;
+  }
+
+  .animate-html h3 {
+    font-size: 1.3rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: #1e293b;
+    clear: both;
+  }
+</style>
