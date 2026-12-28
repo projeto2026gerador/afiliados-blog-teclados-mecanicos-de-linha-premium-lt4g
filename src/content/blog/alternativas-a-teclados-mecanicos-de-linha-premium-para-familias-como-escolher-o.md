@@ -2,7 +2,7 @@
 title: "Alternativas a Teclados Mecânicos de Linha Premium para Famílias como escolher: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Teclados Mecânicos de Linha Premium para Famílias como escolher: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-teclados-mecanicos-de-linha-premium-para-familias-como-escolher-o.jpg"
+heroImage: "https://images.pexels.com/photos/34877295/pexels-photo-34877295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclado_mecanico"
   - "economia"

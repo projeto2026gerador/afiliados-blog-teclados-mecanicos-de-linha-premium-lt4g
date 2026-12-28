@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Teclados Mecânicos de Linha Premium para Famílias como escolher que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Teclados Mecânicos de Linha Premium para Famílias como escolher que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-teclados-mecanicos-de-linha-premium-para-familias-como-es.jpg"
+heroImage: "https://images.pexels.com/photos/35655044/pexels-photo-35655044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclado mecânico premium"
   - "switches de teclados"

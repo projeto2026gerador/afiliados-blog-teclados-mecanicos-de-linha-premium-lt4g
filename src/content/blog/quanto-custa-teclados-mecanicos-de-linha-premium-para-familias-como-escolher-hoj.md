@@ -2,7 +2,7 @@
 title: "Quanto Custa Teclados Mecânicos de Linha Premium para Famílias como escolher Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Teclados Mecânicos de Linha Premium para Famílias como escolher Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-28"
-heroImage: "/images/quanto-custa-teclados-mecanicos-de-linha-premium-para-familias-como-escolher-hoj.jpg"
+heroImage: "https://images.pexels.com/photos/32755757/pexels-photo-32755757.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos premium"
   - "escolha de produtos"

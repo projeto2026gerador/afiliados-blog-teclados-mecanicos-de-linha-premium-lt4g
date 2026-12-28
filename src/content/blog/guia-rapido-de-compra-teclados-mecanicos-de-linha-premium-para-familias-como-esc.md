@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Teclados Mecânicos de Linha Premium para Famílias como escolher Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Teclados Mecânicos de Linha Premium para Famílias como escolher Bom e Barato Existe?"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-teclados-mecanicos-de-linha-premium-para-familias-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/6804466/pexels-photo-6804466.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecanicos"
   - "escolha de produtos tecnologicos"

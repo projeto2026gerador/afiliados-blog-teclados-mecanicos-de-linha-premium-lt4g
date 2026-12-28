@@ -2,7 +2,7 @@
 title: "4 Recursos Indispensáveis que Todo Bom Teclados Mecânicos de Linha Premium para Famílias como escolher Precisa Ter"
 description: "4 Recursos Indispensáveis que Todo Bom Teclados Mecânicos de Linha Premium para Famílias como escolher Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/4-recursos-indispensaveis-que-todo-bom-teclados-mecanicos-de-linha-premium-para-.jpg"
+heroImage: "https://images.pexels.com/photos/34877294/pexels-photo-34877294.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos"
   - "família"

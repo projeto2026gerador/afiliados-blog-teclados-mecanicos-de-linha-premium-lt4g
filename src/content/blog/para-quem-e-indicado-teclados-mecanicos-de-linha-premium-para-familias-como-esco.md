@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Teclados Mecânicos de Linha Premium para Famílias como escolher? Descubra se Serve para Você"
 description: "Descubra se teclados mecânicos premium são o melhor investimento para sua família. Confira nossas dicas e critérios de compra."
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-teclados-mecanicos-de-linha-premium-para-familias-como-esco.jpg"
+heroImage: "https://images.pexels.com/photos/32755757/pexels-photo-32755757.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos"
   - "produtos premium"

@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Teclados Mecânicos de Linha Premium para Famílias como escolher Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Teclados Mecânicos de Linha Premium para Famílias como escolher Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-teclados-mecanicos-de-linha-premium-para-familias-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/32755757/pexels-photo-32755757.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclado-mecânico-premium"
   - "ergonomia-teclado"

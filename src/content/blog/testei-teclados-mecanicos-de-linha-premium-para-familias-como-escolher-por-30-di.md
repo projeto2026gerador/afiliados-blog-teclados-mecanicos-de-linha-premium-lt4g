@@ -2,7 +2,7 @@
 title: "Testei Teclados Mecânicos de Linha Premium para Famílias como escolher por 30 Dias: O Que Realmente Importa"
 description: "Testei Teclados Mecânicos de Linha Premium para Famílias como escolher por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-teclados-mecanicos-de-linha-premium-para-familias-como-escolher-por-30-di.jpg"
+heroImage: "https://images.pexels.com/photos/35655044/pexels-photo-35655044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Teclados Mecânicos Premium"
   - "Ergonomia de Teclados"

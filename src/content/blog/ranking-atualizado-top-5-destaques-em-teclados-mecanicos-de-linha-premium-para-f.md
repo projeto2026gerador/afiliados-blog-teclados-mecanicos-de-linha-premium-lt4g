@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 5 Destaques em Teclados Mecânicos de Linha Premium para Famílias como escolher"
 description: "Ranking Atualizado: Top 5 Destaques em Teclados Mecânicos de Linha Premium para Famílias como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-5-destaques-em-teclados-mecanicos-de-linha-premium-para-f.jpg"
+heroImage: "https://images.pexels.com/photos/27361690/pexels-photo-27361690.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos premium"
   - "escolha de produtos tecnológicos"
