@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Teclados Mecânicos de Linha Premium para Famílias na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Teclados Mecânicos de Linha Premium para Famílias na Prática — Veja o Veredito"
 pubDate: "2026-12-28"
-heroImage: "/images/review-completo-testamos-teclados-mecanicos-de-linha-premium-para-familias-na-pr.jpg"
+heroImage: "https://images.pexels.com/photos/34877295/pexels-photo-34877295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "review"
   - "completo"

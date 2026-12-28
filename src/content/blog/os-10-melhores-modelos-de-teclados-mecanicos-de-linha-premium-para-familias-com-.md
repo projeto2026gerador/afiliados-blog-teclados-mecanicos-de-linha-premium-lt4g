@@ -2,7 +2,7 @@
 title: "Os 10 Melhores Modelos de Teclados Mecânicos de Linha Premium para Famílias com Ótimo Custo-Benefício"
 description: "Os 10 Melhores Modelos de Teclados Mecânicos de Linha Premium para Famílias com Ótimo Custo-Benefício"
 pubDate: "2026-12-28"
-heroImage: "/images/os-10-melhores-modelos-de-teclados-mecanicos-de-linha-premium-para-familias-com-.jpg"
+heroImage: "https://images.pexels.com/photos/9020272/pexels-photo-9020272.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos premium"
   - "custo-benefício"

@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Teclados Mecânicos de Linha Premium para Famílias Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Teclados Mecânicos de Linha Premium para Famílias Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-28"
-heroImage: "/images/pequenos-detalhes-em-teclados-mecanicos-de-linha-premium-para-familias-que-fazem.jpg"
+heroImage: "https://images.pexels.com/photos/35655040/pexels-photo-35655040.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos premium"
   - "escolhendo o melhor teclado"

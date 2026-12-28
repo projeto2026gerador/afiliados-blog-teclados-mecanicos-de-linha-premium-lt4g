@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Teclados Mecânicos de Linha Premium para Famílias"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Teclados Mecânicos de Linha Premium para Famílias"
 pubDate: "2026-12-28"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-teclados-mecanicos-de-linha-premium-para.jpg"
+heroImage: "https://images.pexels.com/photos/34563105/pexels-photo-34563105.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclado mecânico premium"
   - "escolha do teclado para família"

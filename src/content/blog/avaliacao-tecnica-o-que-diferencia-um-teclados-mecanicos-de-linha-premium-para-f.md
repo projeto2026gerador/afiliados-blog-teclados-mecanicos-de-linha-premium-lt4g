@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Teclados Mecânicos de Linha Premium para Famílias Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Teclados Mecânicos de Linha Premium para Famílias Comum de um Profissional"
 pubDate: "2026-12-28"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-teclados-mecanicos-de-linha-premium-para-f.jpg"
+heroImage: "https://images.pexels.com/photos/32755757/pexels-photo-32755757.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecanicos"
   - "linha premium"

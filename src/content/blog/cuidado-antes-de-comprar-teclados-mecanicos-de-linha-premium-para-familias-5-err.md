@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Teclados Mecânicos de Linha Premium para Famílias: 5 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Teclados Mecânicos de Linha Premium para Famílias: 5 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-antes-de-comprar-teclados-mecanicos-de-linha-premium-para-familias-5-err.jpg"
+heroImage: "https://images.pexels.com/photos/15372894/pexels-photo-15372894.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos premium"
   - "switches Cherry MX"

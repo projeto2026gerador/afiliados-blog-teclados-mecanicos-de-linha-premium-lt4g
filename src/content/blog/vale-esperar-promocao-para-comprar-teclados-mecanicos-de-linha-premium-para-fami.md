@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Teclados Mecânicos de Linha Premium para Famílias em 2026?"
 description: "Vale Esperar Promoção para Comprar Teclados Mecânicos de Linha Premium para Famílias em 2026?"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-esperar-promocao-para-comprar-teclados-mecanicos-de-linha-premium-para-fami.jpg"
+heroImage: "https://images.pexels.com/photos/34928007/pexels-photo-34928007.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos premium"
   - "comprar teclado"

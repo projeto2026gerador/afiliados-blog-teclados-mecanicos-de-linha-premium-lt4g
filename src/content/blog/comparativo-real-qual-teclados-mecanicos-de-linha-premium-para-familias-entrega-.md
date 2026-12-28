@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Teclados Mecânicos de Linha Premium para Famílias Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Teclados Mecânicos de Linha Premium para Famílias Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-teclados-mecanicos-de-linha-premium-para-familias-entrega-.jpg"
+heroImage: "https://images.pexels.com/photos/9020272/pexels-photo-9020272.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Teclados Mecânicos Premium"
   - "Corsair K95 Platinum RGB"

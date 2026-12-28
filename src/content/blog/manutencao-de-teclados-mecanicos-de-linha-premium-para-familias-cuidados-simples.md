@@ -2,7 +2,7 @@
 title: "Manutenção de Teclados Mecânicos de Linha Premium para Famílias: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Teclados Mecânicos de Linha Premium para Famílias: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-teclados-mecanicos-de-linha-premium-para-familias-cuidados-simples.jpg"
+heroImage: "https://images.pexels.com/photos/5805490/pexels-photo-5805490.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos"
   - "manutenção de equipamentos eletrônicos"

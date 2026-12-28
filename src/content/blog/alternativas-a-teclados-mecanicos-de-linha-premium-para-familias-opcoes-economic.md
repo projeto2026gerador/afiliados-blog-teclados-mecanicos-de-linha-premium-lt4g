@@ -2,7 +2,7 @@
 title: "Alternativas a Teclados Mecânicos de Linha Premium para Famílias: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Teclados Mecânicos de Linha Premium para Famílias: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-teclados-mecanicos-de-linha-premium-para-familias-opcoes-economic.jpg"
+heroImage: "https://images.pexels.com/photos/18966472/pexels-photo-18966472.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Teclados Mecânicos"
   - "Logitech G213"

@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Teclados Mecânicos de Linha Premium para Famílias: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Teclados Mecânicos de Linha Premium para Famílias: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-28"
-heroImage: "/images/barato-vs-premium-em-teclados-mecanicos-de-linha-premium-para-familias-onde-real.jpg"
+heroImage: "https://images.pexels.com/photos/28842075/pexels-photo-28842075.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Teclados Mecânicos Premium"
   - "Família"

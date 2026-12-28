@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Teclados Mecânicos de Linha Premium para Famílias por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Teclados Mecânicos de Linha Premium para Famílias por Muito Mais Tempo"
 pubDate: "2026-12-28"
-heroImage: "/images/dicas-praticas-para-aproveitar-teclados-mecanicos-de-linha-premium-para-familias.jpg"
+heroImage: "https://images.pexels.com/photos/39508140/pexels-photo-39508140.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos"
   - "linha premium"

@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Teclados Mecânicos de Linha Premium para Famílias que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Teclados Mecânicos de Linha Premium para Famílias que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-teclados-mecanicos-de-linha-premium-para-familias-que-voc.jpg"
+heroImage: "https://images.pexels.com/photos/15372894/pexels-photo-15372894.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Teclado Mecânico Premium"
   - "Logitech G915 TKL Wireless"
