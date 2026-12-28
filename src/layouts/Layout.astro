@@ -24,6 +24,7 @@ const fullTitle = title.includes(SITE_TITLE) ? title : `${title} | ${SITE_TITLE}
 		<meta property="og:title" content={fullTitle} />
 		<meta property="og:description" content={description} />
 		<meta property="og:type" content={isArticle ? 'article' : 'website'} />
+			<link rel="sitemap" href="/sitemap-index.xml" />
 	</head>
 	<body>
 		<div class="disclosure">Transparência: Como associado, podemos receber comissão por compras qualificadas sem custo extra para você.</div>

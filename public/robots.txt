@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afiliados-blog-teclados-mecanicos-de-linha-premium-lt4g.pages.dev/sitemap-index.xml
