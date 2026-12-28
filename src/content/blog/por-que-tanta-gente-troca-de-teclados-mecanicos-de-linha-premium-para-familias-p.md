@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Teclados Mecânicos de Linha Premium para Famílias problemas e soluções Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Teclados Mecânicos de Linha Premium para Famílias problemas e soluções Depois de Poucos Meses?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-teclados-mecanicos-de-linha-premium-para-familias-p.jpg"
+heroImage: "https://images.pexels.com/photos/6804466/pexels-photo-6804466.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos"
   - "manutenção teclados mecanicos"
