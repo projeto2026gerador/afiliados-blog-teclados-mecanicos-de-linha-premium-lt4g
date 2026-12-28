@@ -2,7 +2,7 @@
 title: "Qual Marca de Teclados Mecânicos de Linha Premium para Famílias comparativos Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Teclados Mecânicos de Linha Premium para Famílias comparativos Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-28"
-heroImage: "/images/qual-marca-de-teclados-mecanicos-de-linha-premium-para-familias-comparativos-tem.jpg"
+heroImage: "https://images.pexels.com/photos/9020272/pexels-photo-9020272.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclado mecânico premium"
   - "assistência técnica"

@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 8 Opções de Teclados Mecânicos de Linha Premium para Famílias comparativos Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 8 Opções de Teclados Mecânicos de Linha Premium para Famílias comparativos Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-8-opcoes-de-teclados-mecanicos-de-linha-premium-para-fam.jpg"
+heroImage: "https://images.pexels.com/photos/3829226/pexels-photo-3829226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "custo"

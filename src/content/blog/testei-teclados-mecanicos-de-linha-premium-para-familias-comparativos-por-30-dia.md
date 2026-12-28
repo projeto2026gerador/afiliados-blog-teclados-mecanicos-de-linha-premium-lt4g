@@ -2,7 +2,7 @@
 title: "Testei Teclados Mecânicos de Linha Premium para Famílias comparativos por 30 Dias: O Que Realmente Importa"
 description: "Testei Teclados Mecânicos de Linha Premium para Famílias comparativos por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-teclados-mecanicos-de-linha-premium-para-familias-comparativos-por-30-dia.jpg"
+heroImage: "https://images.pexels.com/photos/18966472/pexels-photo-18966472.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos premium"
   - "comparativos de teclados"

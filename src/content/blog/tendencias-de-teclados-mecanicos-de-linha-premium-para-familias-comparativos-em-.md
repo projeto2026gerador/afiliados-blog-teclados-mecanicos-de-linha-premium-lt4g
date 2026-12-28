@@ -2,7 +2,7 @@
 title: "Tendências de Teclados Mecânicos de Linha Premium para Famílias comparativos em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Teclados Mecânicos de Linha Premium para Famílias comparativos em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-teclados-mecanicos-de-linha-premium-para-familias-comparativos-em-.jpg"
+heroImage: "https://images.pexels.com/photos/24181866/pexels-photo-24181866.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos premium"
   - "tendências tecnológicas 2026"

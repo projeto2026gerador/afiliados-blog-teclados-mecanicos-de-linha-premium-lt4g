@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Teclados Mecânicos de Linha Premium para Famílias comparativos que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Teclados Mecânicos de Linha Premium para Famílias comparativos que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-teclados-mecanicos-de-linha-premium-para-familias-compara.jpg"
+heroImage: "https://images.pexels.com/photos/9020272/pexels-photo-9020272.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Teclados Mecânicos Premium"
   - "Ergonomia em Computadores"

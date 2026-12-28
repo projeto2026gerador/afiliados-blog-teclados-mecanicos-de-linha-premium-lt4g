@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Teclados Mecânicos de Linha Premium para Famílias comparativos Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Teclados Mecânicos de Linha Premium para Famílias comparativos Nos Últimos Meses [2026]"
 pubDate: "2026-12-28"
-heroImage: "/images/tudo-que-mudou-em-teclados-mecanicos-de-linha-premium-para-familias-comparativos.jpg"
+heroImage: "https://images.pexels.com/photos/31076950/pexels-photo-31076950.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclado mecânico"
   - "ergonomia"

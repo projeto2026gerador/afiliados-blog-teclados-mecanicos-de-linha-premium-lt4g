@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Teclados Mecânicos de Linha Premium para Famílias comparativos na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Teclados Mecânicos de Linha Premium para Famílias comparativos na Prática — Veja o Veredito"
 pubDate: "2026-12-28"
-heroImage: "/images/review-completo-testamos-teclados-mecanicos-de-linha-premium-para-familias-compa.jpg"
+heroImage: "https://images.pexels.com/photos/36169777/pexels-photo-36169777.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "teclados mecânicos premium"
   - "Logitech G513 Carbon Lightweight Mechanical Keyboard"
