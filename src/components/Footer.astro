@@ -1,209 +1,48 @@
 ---
+import { SITE_TITLE } from '../consts';
+const year = new Date().getFullYear();
 ---
 
 <footer class="site-footer">
-  <div class="footer-container">
-    <div class="footer-brand">
-      <div class="footer-logo">
-        <div class="logo-icon">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 14v4a2 2 0 002 2h12a2 2 0 002-2v-4" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M2 14h20" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M6 14V8a2 2 0 012-2h8a2 2 0 012 2v6" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <div class="logo-text">
-          <span class="logo-title">MELHORES SOFÁS</span>
-          <span class="logo-subtitle">análises e resenhas</span>
-        </div>
-      </div>
-      <p class="brand-desc">Análises detalhadas, comparativos e guias de compra para você escolher o melhor sofá. Avaliamos conforto, durabilidade, materiais e muito mais.</p>
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="/politica-de-privacidade">Política de Privacidade</a>
+      <span>&bull;</span>
+      <a href="/contato">Contato</a>
     </div>
-    
-    <div class="footer-info">
-      <div class="info-group">
-        <span class="info-title">Nosso Foco:</span>
-        <p class="info-content">Análises independentes de sofás, poltronas e estofados para o consumidor brasileiro.</p>
-      </div>
-      
-      <div class="info-group">
-        <span class="info-title">Atualizado:</span>
-        <p class="info-content">Conteúdo revisado e atualizado regularmente com os lançamentos do mercado.</p>
-      </div>
-      
-      <div class="info-group">
-        <span class="info-title">Aviso de Afiliado:</span>
-        <p class="info-content">Este site contém links de afiliados. Ao comprar, você nos apoia sem custo extra.</p>
-      </div>
-    </div>
-  </div>
-  
-  <div class="footer-bottom">
-    <div class="bottom-container">
-      <p class="copyright">&copy; {new Date().getFullYear()} MelhoresSofas.com.br - Todos os direitos reservados.</p>
-      <div class="bottom-links">
-        <a href="/">Home</a>
-        <a href="/politica-de-privacidade">Política de Privacidade</a>
-        <a href="/contato">Contato</a>
-      </div>
-    </div>
+    <strong>{SITE_TITLE}</strong> &mdash; Análises Independentes, Comparativos e Guias de Compra.<br />
+    &copy; {year} Todos os direitos reservados.
   </div>
 </footer>
 
 <style>
   .site-footer {
-    background-color: #ffffff;
-    border-top: 1px solid var(--border-color);
-    padding: 3rem 0 1.5rem 0;
-    margin-top: auto;
-    color: var(--text-main);
-  }
-
-  .footer-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 1.5rem 2.5rem 1.5rem;
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
-
-  @media (min-width: 768px) {
-    .footer-container {
-      grid-template-columns: 1.2fr 1fr;
-      gap: 4rem;
-    }
-  }
-
-  .footer-brand {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .footer-logo {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-  }
-
-  .logo-icon {
-    width: 42px;
-    height: 42px;
-    background-color: #fef3c7;
-    border: 2px solid #fde68a;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 7px;
-  }
-
-  .logo-icon svg {
-    width: 100%;
-    height: 100%;
-  }
-
-  .logo-text {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .logo-title {
-    font-weight: 800;
-    font-size: 1.15rem;
-    color: #0f172a;
-    letter-spacing: 0.05em;
-    line-height: 1.1;
-  }
-
-  .logo-subtitle {
-    font-size: 0.7rem;
-    color: var(--text-muted);
-    font-weight: 500;
-    text-transform: lowercase;
-  }
-
-  .brand-desc {
-    font-size: 0.95rem;
-    color: var(--text-muted);
-    max-width: 400px;
-    line-height: 1.5;
-  }
-
-  .footer-info {
-    display: flex;
-    flex-direction: column;
-    gap: 1.25rem;
-  }
-
-  .info-group {
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
-  }
-
-  .info-title {
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: #0f172a;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-  }
-
-  .info-content {
-    font-size: 0.95rem;
-    color: var(--text-muted);
-  }
-
-  .info-content a {
-    color: var(--text-muted);
-  }
-
-  .info-content a:hover {
-    color: var(--primary-color);
-  }
-
-  .footer-bottom {
-    border-top: 1px solid var(--border-color);
-    padding-top: 1.5rem;
-  }
-
-  .bottom-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 1.5rem;
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-    align-items: center;
-  }
-
-  @media (min-width: 768px) {
-    .bottom-container {
-      flex-direction: row;
-      justify-content: space-between;
-    }
-  }
-
-  .copyright {
-    font-size: 0.85rem;
-    color: var(--text-muted);
+    background: var(--disc);
+    color: #cbd5e1;
+    padding: 28px 0;
+    font-size: 13.5px;
     text-align: center;
+    margin-top: auto;
   }
-
-  .bottom-links {
+  .site-footer strong {
+    color: #ffffff;
+  }
+  .footer-links {
     display: flex;
-    gap: 1.5rem;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    font-size: 13px;
   }
-
-  .bottom-links a {
-    font-size: 0.85rem;
-    color: var(--text-muted);
-    font-weight: 500;
+  .footer-links a {
+    color: #e2e8f0;
+    text-decoration: none;
   }
-
-  .bottom-links a:hover {
-    color: var(--primary-color);
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+  .footer-links span {
+    opacity: 0.45;
   }
 </style>
